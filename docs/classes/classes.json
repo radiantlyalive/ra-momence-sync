@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T10:37:30.707Z",
- "count": 11,
+ "generatedAt": "2026-11-29T18:53:24.609Z",
+ "count": 19,
  "sessions": [
   {
    "id": 147886863,
@@ -8,7 +8,7 @@
    "startsAt": "2026-11-29T23:30:00.000Z",
    "endsAt": "2026-11-30T00:45:00.000Z",
    "durationInMinutes": 75,
-   "spotsLeft": 43,
+   "spotsLeft": 40,
    "teacher": "Sari Dewi",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/147886863"
@@ -19,7 +19,7 @@
    "startsAt": "2026-11-30T01:00:00.000Z",
    "endsAt": "2026-11-30T02:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 26,
+   "spotsLeft": 24,
    "teacher": "Samten Kriya",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/147887315"
@@ -30,7 +30,7 @@
    "startsAt": "2026-11-30T01:00:00.000Z",
    "endsAt": "2026-11-30T02:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 49,
+   "spotsLeft": 47,
    "teacher": "Niko Kisic",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/147886991"
@@ -52,7 +52,7 @@
    "startsAt": "2026-11-30T03:00:00.000Z",
    "endsAt": "2026-11-30T04:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 49,
+   "spotsLeft": 45,
    "teacher": "Niko Kisic",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/147887126"
@@ -85,7 +85,7 @@
    "startsAt": "2026-11-30T08:00:00.000Z",
    "endsAt": "2026-11-30T09:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 49,
+   "spotsLeft": 50,
    "teacher": "Niko Kisic",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/147887744"
@@ -118,10 +118,98 @@
    "startsAt": "2026-11-30T10:00:00.000Z",
    "endsAt": "2026-11-30T11:15:00.000Z",
    "durationInMinutes": 75,
-   "spotsLeft": 48,
+   "spotsLeft": 47,
    "teacher": "Lucinda Rose Muldoon",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/147888692"
+  },
+  {
+   "id": 147480853,
+   "name": "Anniversary Day | Mini Chanting & RA Vinyasa | Donation",
+   "startsAt": "2026-12-01T00:40:00.000Z",
+   "endsAt": "2026-12-01T02:30:00.000Z",
+   "durationInMinutes": 110,
+   "spotsLeft": 10,
+   "teacher": "Joëlle Sleebos",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/147480853"
+  },
+  {
+   "id": 146767820,
+   "name": "Anniversary Day | Mini Chanting & RA Vinyasa | Free",
+   "startsAt": "2026-12-01T00:40:00.000Z",
+   "endsAt": "2026-12-01T02:30:00.000Z",
+   "durationInMinutes": 110,
+   "spotsLeft": 0,
+   "teacher": "Joëlle Sleebos",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/146767820"
+  },
+  {
+   "id": 147480869,
+   "name": "Anniversary Day | Hatha Yoga | Donation",
+   "startsAt": "2026-12-01T03:00:00.000Z",
+   "endsAt": "2026-12-01T04:30:00.000Z",
+   "durationInMinutes": 90,
+   "spotsLeft": 21,
+   "teacher": "Niko Kisic",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/147480869"
+  },
+  {
+   "id": 146768012,
+   "name": "Anniversary Day | Hatha Yoga | Free",
+   "startsAt": "2026-12-01T03:00:00.000Z",
+   "endsAt": "2026-12-01T04:30:00.000Z",
+   "durationInMinutes": 90,
+   "spotsLeft": 0,
+   "teacher": "Niko Kisic",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/146768012"
+  },
+  {
+   "id": 146768601,
+   "name": "Anniversary Day | Inside Flow | Free",
+   "startsAt": "2026-12-01T06:30:00.000Z",
+   "endsAt": "2026-12-01T07:45:00.000Z",
+   "durationInMinutes": 75,
+   "spotsLeft": 0,
+   "teacher": "Denise De La Torre",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/146768601"
+  },
+  {
+   "id": 147480901,
+   "name": "Anniversary Day | Inside Flow | Donation",
+   "startsAt": "2026-12-01T06:30:00.000Z",
+   "endsAt": "2026-12-01T07:45:00.000Z",
+   "durationInMinutes": 75,
+   "spotsLeft": 12,
+   "teacher": "Denise De La Torre",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/147480901"
+  },
+  {
+   "id": 147480970,
+   "name": "Anniversary Day | Vinyasa Krama | Donation",
+   "startsAt": "2026-12-01T08:00:00.000Z",
+   "endsAt": "2026-12-01T09:15:00.000Z",
+   "durationInMinutes": 75,
+   "spotsLeft": 23,
+   "teacher": "Nitin Bartwal",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/147480970"
+  },
+  {
+   "id": 146768608,
+   "name": "Anniversary Day | Vinyasa Krama | Free",
+   "startsAt": "2026-12-01T08:00:00.000Z",
+   "endsAt": "2026-12-01T09:15:00.000Z",
+   "durationInMinutes": 75,
+   "spotsLeft": 14,
+   "teacher": "Nitin Bartwal",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/146768608"
   }
  ]
 }
