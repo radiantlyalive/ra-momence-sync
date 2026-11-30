@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T09:53:19.288Z",
+ "generatedAt": "2026-11-30T23:10:58.668Z",
  "count": 25,
  "sessions": [
   {
@@ -10,7 +10,7 @@
    "startsAt": "2026-12-01T10:00:00.000Z",
    "endsAt": "2026-12-01T11:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 16,
+   "spotsLeft": 15,
    "teacher": {
     "name": "Alexandra McRobert",
     "pictureUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/162087-picture.jpg?t=1749794132709"
@@ -67,7 +67,7 @@
    "startsAt": "2026-12-04T07:00:00.000Z",
    "endsAt": "2026-12-04T09:00:00.000Z",
    "durationInMinutes": 120,
-   "spotsLeft": 25,
+   "spotsLeft": 24,
    "teacher": {
     "name": "Devi Ma",
     "pictureUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/2860-picture.jpg?t=1657533113"
