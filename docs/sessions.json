@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T08:15:34.424Z",
+ "generatedAt": "2026-12-04T17:17:07.837Z",
  "count": 18,
  "sessions": [
   {
@@ -29,7 +29,7 @@
    "startsAt": "2026-12-05T09:00:00.000Z",
    "endsAt": "2026-12-05T11:00:00.000Z",
    "durationInMinutes": 120,
-   "spotsLeft": 18,
+   "spotsLeft": 17,
    "teacher": {
     "name": "Lionel Martinez (Mysticlio)",
     "pictureUrl": "https://images.momence.com/h/5617/session-host-photo/e936e880-f3b0-4f6f-b7f0-ad69a4837b40.jpeg"
