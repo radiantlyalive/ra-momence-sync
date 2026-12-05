@@ -1,26 +1,7 @@
 {
- "generatedAt": "2026-12-04T17:17:07.837Z",
- "count": 18,
+ "generatedAt": "2026-12-05T07:48:43.480Z",
+ "count": 17,
  "sessions": [
-  {
-   "id": 147830049,
-   "name": "Sound Healing | Tibetan Sound Healing",
-   "type": "Workshop",
-   "description": "<p>Imagine lying down, your body cradled by the earth, as the ancient, resonant tones of Tibetan singing bowls wash over you. This is not merely a listening experience; it is a deep, cellular immersion. Using the profound principles of traditional Tibetan sound healing, we invite you to journey inward, where the vibrations work on multiple layers of your being—physical, mental, and energetic.</p><p>The soothing vibrations, rich with harmonic overtones, resonate through every cell, every tissue, and every subtle channel of your body. This is a therapeutic process that bypasses the analytical mind, speaking directly to the body&#39;s innate wisdom. You will feel tension melt away, stress dissolve, and a profound sense of inner peace begin to emerge.</p><p>This is a practice of conscious choice. In this sacred space, you actively choose:<br>• Stillness over rush: Allowing the vibrations to slow your racing thoughts and anchor you in the present moment.<br>• Gratitude over worry: Creating a shift in your emotional frequency, opening your heart to peace and appreciation.<br>• Presence over distraction: Turning your awareness inward, away from the noise of the outside world, and connecting with your truest self.</p><p>DATE &amp; TIME<br>December 5 | 13:00 - 14:15</p><p>PRICE<br>Regular Price: 250.000 IDR<br>Early Bird Price: 200.000 IDR | Valid until December 2</p><p>ABOUT RICARDO<br>Ricardo is a Yoga Alliance Registered Teacher (RYT 500+ hours) who brings unique expertise to his global yoga practice. Teaching in diverse settings, he offers a multicultural learning experience. His deep understanding of the body–mind connection enhances transformative yoga experiences for students of all levels.</p><p>Committed to dynamic and somatic self-exploration, he fosters a holistic approach to well-being, guiding students through a meaningful and transformative journey. Ricardo creates enriching and empowering yoga experiences.</p><p>Terms of service: https://www.radiantlyalive.com/terms-of-service-studio</p>",
-   "startsAt": "2026-12-05T05:00:00.000Z",
-   "endsAt": "2026-12-05T06:15:00.000Z",
-   "durationInMinutes": 75,
-   "spotsLeft": null,
-   "teacher": {
-    "name": "Ricardo Roestenburg",
-    "pictureUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/293348-picture.jpg?t=1767154373620"
-   },
-   "location": "Radiantly Alive Ubud",
-   "isInPerson": true,
-   "imageUrl": "https://images.momence.com/h/5617/session-banner/48d6bc31-6513-4486-b18c-e314c621892a.jpeg",
-   "tags": [],
-   "bookUrl": "https://momence.com/s/147830049"
-  },
   {
    "id": 147661845,
    "name": "Event | Vocal Edging: A Living Laboratory at the Frontier of the Inexpressible",
@@ -29,7 +10,7 @@
    "startsAt": "2026-12-05T09:00:00.000Z",
    "endsAt": "2026-12-05T11:00:00.000Z",
    "durationInMinutes": 120,
-   "spotsLeft": 17,
+   "spotsLeft": 16,
    "teacher": {
     "name": "Lionel Martinez (Mysticlio)",
     "pictureUrl": "https://images.momence.com/h/5617/session-host-photo/e936e880-f3b0-4f6f-b7f0-ad69a4837b40.jpeg"
