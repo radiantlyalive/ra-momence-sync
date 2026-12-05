@@ -1,25 +1,14 @@
 {
- "generatedAt": "2026-12-04T17:17:08.267Z",
- "count": 15,
+ "generatedAt": "2026-12-05T00:02:07.621Z",
+ "count": 14,
  "sessions": [
-  {
-   "id": 147886916,
-   "name": "Class | Gentle Flow",
-   "startsAt": "2026-12-04T23:30:00.000Z",
-   "endsAt": "2026-12-05T00:45:00.000Z",
-   "durationInMinutes": 75,
-   "spotsLeft": 45,
-   "teacher": "Lucinda Rose Muldoon",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/147886916"
-  },
   {
    "id": 147887044,
    "name": "Class | RA Vinyasa",
    "startsAt": "2026-12-05T01:00:00.000Z",
    "endsAt": "2026-12-05T02:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 44,
+   "spotsLeft": 43,
    "teacher": "Sari Dewi",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/147887044"
