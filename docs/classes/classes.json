@@ -1,102 +1,14 @@
 {
- "generatedAt": "2026-12-12T15:56:26.196Z",
- "count": 10,
+ "generatedAt": "2026-12-13T06:18:55.206Z",
+ "count": 13,
  "sessions": [
-  {
-   "id": 148248075,
-   "name": "Class | Gentle Flow",
-   "startsAt": "2026-12-12T23:30:00.000Z",
-   "endsAt": "2026-12-13T00:45:00.000Z",
-   "durationInMinutes": 75,
-   "spotsLeft": 47,
-   "teacher": "Sari Dewi",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/148248075"
-  },
-  {
-   "id": 148249724,
-   "name": "Class | Himalayan Kriya Yoga",
-   "startsAt": "2026-12-13T01:00:00.000Z",
-   "endsAt": "2026-12-13T02:30:00.000Z",
-   "durationInMinutes": 90,
-   "spotsLeft": 22,
-   "teacher": "Samten Kriya",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/148249724"
-  },
-  {
-   "id": 148249397,
-   "name": "Class | RA Vinyasa",
-   "startsAt": "2026-12-13T01:00:00.000Z",
-   "endsAt": "2026-12-13T02:30:00.000Z",
-   "durationInMinutes": 90,
-   "spotsLeft": 43,
-   "teacher": "Ade Adinata",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/148249397"
-  },
-  {
-   "id": 148249487,
-   "name": "Class | Black Lotus Vinyasa",
-   "startsAt": "2026-12-13T02:00:00.000Z",
-   "endsAt": "2026-12-13T03:45:00.000Z",
-   "durationInMinutes": 105,
-   "spotsLeft": 49,
-   "teacher": "Laila Elidrissi",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/148249487"
-  },
-  {
-   "id": 148250191,
-   "name": "Class | Inside Flow",
-   "startsAt": "2026-12-13T03:00:00.000Z",
-   "endsAt": "2026-12-13T04:30:00.000Z",
-   "durationInMinutes": 90,
-   "spotsLeft": 50,
-   "teacher": "Denise De La Torre",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/148250191"
-  },
-  {
-   "id": 148249703,
-   "name": "Class | Hatha",
-   "startsAt": "2026-12-13T03:00:00.000Z",
-   "endsAt": "2026-12-13T04:30:00.000Z",
-   "durationInMinutes": 90,
-   "spotsLeft": 48,
-   "teacher": "Maximilien Pierre Leullieux",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/148249703"
-  },
-  {
-   "id": 148249712,
-   "name": "Open shala for self practice",
-   "startsAt": "2026-12-13T05:00:00.000Z",
-   "endsAt": "2026-12-13T07:00:00.000Z",
-   "durationInMinutes": 120,
-   "spotsLeft": 50,
-   "teacher": "Radiantly Alive",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/148249712"
-  },
-  {
-   "id": 148250766,
-   "name": "Class | Fly High Yoga",
-   "startsAt": "2026-12-13T05:00:00.000Z",
-   "endsAt": "2026-12-13T06:15:00.000Z",
-   "durationInMinutes": 75,
-   "spotsLeft": 15,
-   "teacher": "Ryan Miller",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/148250766"
-  },
   {
    "id": 148250821,
    "name": "Class | RA Vinyasa",
    "startsAt": "2026-12-13T08:00:00.000Z",
    "endsAt": "2026-12-13T09:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 47,
+   "spotsLeft": 42,
    "teacher": "Sari Dewi",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/148250821"
@@ -107,10 +19,131 @@
    "startsAt": "2026-12-13T10:00:00.000Z",
    "endsAt": "2026-12-13T11:15:00.000Z",
    "durationInMinutes": 75,
-   "spotsLeft": 48,
+   "spotsLeft": 44,
    "teacher": "Maximilien Pierre Leullieux",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/148250913"
+  },
+  {
+   "id": 148651915,
+   "name": "Class | Gentle Flow",
+   "startsAt": "2026-12-13T23:30:00.000Z",
+   "endsAt": "2026-12-14T00:45:00.000Z",
+   "durationInMinutes": 75,
+   "spotsLeft": 47,
+   "teacher": "Niko Kisic",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/148651915"
+  },
+  {
+   "id": 148651922,
+   "name": "Class | RA Vinyasa",
+   "startsAt": "2026-12-14T01:00:00.000Z",
+   "endsAt": "2026-12-14T02:30:00.000Z",
+   "durationInMinutes": 90,
+   "spotsLeft": 47,
+   "teacher": "Denise De La Torre",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/148651922"
+  },
+  {
+   "id": 148651968,
+   "name": "Class | Himalayan Kriya Yoga",
+   "startsAt": "2026-12-14T01:00:00.000Z",
+   "endsAt": "2026-12-14T02:30:00.000Z",
+   "durationInMinutes": 90,
+   "spotsLeft": 27,
+   "teacher": "Samten Kriya",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/148651968"
+  },
+  {
+   "id": 148652021,
+   "name": "Class | Black Lotus Vinyasa",
+   "startsAt": "2026-12-14T02:00:00.000Z",
+   "endsAt": "2026-12-14T03:45:00.000Z",
+   "durationInMinutes": 105,
+   "spotsLeft": 50,
+   "teacher": "Laila Elidrissi",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/148652021"
+  },
+  {
+   "id": 148652078,
+   "name": "Class | Hatha",
+   "startsAt": "2026-12-14T03:00:00.000Z",
+   "endsAt": "2026-12-14T04:30:00.000Z",
+   "durationInMinutes": 90,
+   "spotsLeft": 50,
+   "teacher": "Niko Kisic",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/148652078"
+  },
+  {
+   "id": 148652076,
+   "name": "Class | Yin & Meditation",
+   "startsAt": "2026-12-14T03:00:00.000Z",
+   "endsAt": "2026-12-14T04:15:00.000Z",
+   "durationInMinutes": 75,
+   "spotsLeft": 49,
+   "teacher": "Zara Miranda",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/148652076"
+  },
+  {
+   "id": 148652083,
+   "name": "Class | Fly High Yoga",
+   "startsAt": "2026-12-14T05:00:00.000Z",
+   "endsAt": "2026-12-14T06:15:00.000Z",
+   "durationInMinutes": 75,
+   "spotsLeft": 15,
+   "teacher": "Ricardo Roestenburg",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/148652083"
+  },
+  {
+   "id": 148652796,
+   "name": "Class | RA Vinyasa",
+   "startsAt": "2026-12-14T08:00:00.000Z",
+   "endsAt": "2026-12-14T09:30:00.000Z",
+   "durationInMinutes": 90,
+   "spotsLeft": 50,
+   "teacher": "Ade Adinata",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/148652796"
+  },
+  {
+   "id": 148652794,
+   "name": "Class | Beginner Yoga",
+   "startsAt": "2026-12-14T08:00:00.000Z",
+   "endsAt": "2026-12-14T09:15:00.000Z",
+   "durationInMinutes": 75,
+   "spotsLeft": 50,
+   "teacher": "Sari Dewi",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/148652794"
+  },
+  {
+   "id": 148652807,
+   "name": "Class | Ashtanga Inspired",
+   "startsAt": "2026-12-14T09:00:00.000Z",
+   "endsAt": "2026-12-14T10:30:00.000Z",
+   "durationInMinutes": 90,
+   "spotsLeft": 50,
+   "teacher": "Nitin Bartwal",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/148652807"
+  },
+  {
+   "id": 148652810,
+   "name": "Class | Yin",
+   "startsAt": "2026-12-14T10:00:00.000Z",
+   "endsAt": "2026-12-14T11:15:00.000Z",
+   "durationInMinutes": 75,
+   "spotsLeft": 49,
+   "teacher": "Lucinda Rose Muldoon",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/148652810"
   }
  ]
 }
