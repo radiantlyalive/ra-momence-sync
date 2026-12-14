@@ -1,26 +1,7 @@
 {
- "generatedAt": "2026-12-13T22:05:44.285Z",
- "count": 12,
+ "generatedAt": "2026-12-14T09:59:37.540Z",
+ "count": 13,
  "sessions": [
-  {
-   "id": 148577760,
-   "name": "Community | Monk Meditation and Mantra Chanting",
-   "type": "Workshop",
-   "description": "<p>Immerse yourself in a unique blend of Monk Meditation and Mantra Chanting at Radiantly Alive. This free event invites you to experience deep inner peace and spiritual awakening through traditional practices, guided by an experienced facilitator. Whether you&#39;re a seasoned practitioner or new to meditation, this session offers a welcoming space to explore and rejuvenate. Donations are appreciated to support future events.</p><p>Attendees will experience reduced stress, improved focus, and a deeper sense of inner calm through guided meditation and mantra chanting.</p><p>What to Prepare: <br>Comfortable clothing that covers the shoulders, long loose pants, and an open mind.</p><p>Schedule:<br>17:00: Arrival and Introduction<br>17:15: Mantra Singing for Deep Connection to Yourself<br>17:30: Guided Monk Meditation<br>18:15: Weekly Wisdom for Spiritual Living / Closing and Reflections<br>18:30: End</p><p>DATE &amp; TIME<br>Every Monday | 17:00 - 18:30</p><p>PRICE<br>By Donation | Donation is donated to yayasan Bali Meditation Center</p><p>ABOUT MONKS FROM THAILAND<br>This meditation session will be led by experienced monks from Thailand, offering an authentic and deeply rooted practice. Participants will have the unique opportunity to learn traditional techniques directly from the monks, allowing for a more profound spiritual experience.</p>",
-   "startsAt": "2026-12-14T09:00:00.000Z",
-   "endsAt": "2026-12-14T10:30:00.000Z",
-   "durationInMinutes": 90,
-   "spotsLeft": 56,
-   "teacher": {
-    "name": "Bali Meditation Center",
-    "pictureUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/118960-picture.jpg?t=1766630325445"
-   },
-   "location": "Radiantly Alive Ubud",
-   "isInPerson": true,
-   "imageUrl": "https://images.momence.com/h/5617/session-banner/eab0c834-2abd-478c-ade4-304265cef980.jpeg",
-   "tags": [],
-   "bookUrl": "https://momence.com/s/148577760"
-  },
   {
    "id": 147649944,
    "name": "Workshop | Breathwork: Somatic Breath",
@@ -229,6 +210,44 @@
    "imageUrl": "https://images.momence.com/h/5617/session-banner/4ecdf44f-f580-4b21-8edf-4370a1ffdb88.jpeg",
    "tags": [],
    "bookUrl": "https://momence.com/s/148596375"
+  },
+  {
+   "id": 148815718,
+   "name": "Workshop | Spirit of Breath: Shamanic Sound Breath Journey",
+   "type": "Workshop",
+   "description": "<p>SPIRIT OF BREATH <br>SHAMANIC SOUND BREATH JOURNEY</p><p>Spirit of Breath is a gently yet powerful shamanic breathing technique that will Unlock stagnant energies and open your energetic body to connect with higher states of spiritual consciousness, supporting your Spiritual Awakening and your Soul&#39;s evolution into higher states of embodied consciousness.</p><p>You will be held in a multidimensional healing container, supported by ancestral guides and a Council of Light, to help you transform, with grace and ease, any deep-seated Soul wounds, negative mental patterns, or subconscious distorted energies.</p><p>Spirit of Breath is a potent healing modality for clearing fears, trauma, anger, depression, addictions, and negative ancestral patterns held within the multidimensional body, nervous system, or cellular body.</p><p>You will be held in a sacred container by Devi Ma, who brings over 25 years of healing experience. She will bathe you in high-vibrational light frequencies, celestial healing sounds, and ancient codes of healing to support you in reconnecting with the Spirit of your Breath.</p><p>BENEFITS:<br>- Connected to your Spirit<br>- Transformed<br>- Reset<br>- Rebalanced in Mind, Body &amp; Spirit<br>- Recentered<br>- Expanded in Consciousness</p><p>WHAT TO PREPARE<br>Please refrain from using your phone for at least 15 minutes before the event. Take this time to connect with your intention.</p><p>AGENDA AND SCHEDULE: <br>- Arrival &amp; Smudging<br>- Opening of the Shamanic Medicine Circle<br>- Sharing &amp; Guidance<br>- Shamanic Journey<br>- Grounding &amp; Sharing<br>- Closing the Sacred Portal</p><p>DATE &amp; TIME<br>January 14 | 15:00 - 17:00</p><p>PRICE<br>Regular: 500.000 IDR<br>Early bird: 400.000 IDR | Valid until January 11</p><p>ABOUT DEVI MA<br>Devi Ma is a Shamanic Sound Healer, Modern Day Priestess, Multi-Dimensional Light Worker, Reiki Master, Medicine Women, who has been in the healing arts for over two decades, supporting people to heal, transform and awakening to the Essence of their Soul.  Devi Ma holds a sacred space of high vibration frequencies of light and loving presence, to assist you on your journey to heart to Remember the Spirit of Breath.</p><p>Terms of service: https://www.radiantlyalive.com/terms-of-service-studio</p>",
+   "startsAt": "2027-01-14T07:00:00.000Z",
+   "endsAt": "2027-01-14T09:00:00.000Z",
+   "durationInMinutes": 120,
+   "spotsLeft": 25,
+   "teacher": {
+    "name": "Devi Ma",
+    "pictureUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/2860-picture.jpg?t=1657533113"
+   },
+   "location": "Radiantly Alive Ubud",
+   "isInPerson": true,
+   "imageUrl": "https://images.momence.com/h/5617/session-banner/6c5ce9fc-ae6d-4783-9b26-6537bda994d8.jpeg",
+   "tags": [],
+   "bookUrl": "https://momence.com/s/148815718"
+  },
+  {
+   "id": 148815899,
+   "name": "Workshop | Spirit of Breath: Shamanic Sound Breath Journey",
+   "type": "Workshop",
+   "description": "<p>SPIRIT OF BREATH <br>SHAMANIC SOUND BREATH JOURNEY</p><p>Spirit of Breath is a gently yet powerful shamanic breathing technique that will Unlock stagnant energies and open your energetic body to connect with higher states of spiritual consciousness, supporting your Spiritual Awakening and your Soul&#39;s evolution into higher states of embodied consciousness.</p><p>You will be held in a multidimensional healing container, supported by ancestral guides and a Council of Light, to help you transform, with grace and ease, any deep-seated Soul wounds, negative mental patterns, or subconscious distorted energies.</p><p>Spirit of Breath is a potent healing modality for clearing fears, trauma, anger, depression, addictions, and negative ancestral patterns held within the multidimensional body, nervous system, or cellular body.</p><p>You will be held in a sacred container by Devi Ma, who brings over 25 years of healing experience. She will bathe you in high-vibrational light frequencies, celestial healing sounds, and ancient codes of healing to support you in reconnecting with the Spirit of your Breath.</p><p>BENEFITS:<br>- Connected to your Spirit<br>- Transformed<br>- Reset<br>- Rebalanced in Mind, Body &amp; Spirit<br>- Recentered<br>- Expanded in Consciousness</p><p>WHAT TO PREPARE<br>Please refrain from using your phone for at least 15 minutes before the event. Take this time to connect with your intention.</p><p>AGENDA AND SCHEDULE: <br>- Arrival &amp; Smudging<br>- Opening of the Shamanic Medicine Circle<br>- Sharing &amp; Guidance<br>- Shamanic Journey<br>- Grounding &amp; Sharing<br>- Closing the Sacred Portal</p><p>DATE &amp; TIME<br>January 21 | 15:00 - 17:00</p><p>PRICE<br>Regular: 500.000 IDR<br>Early bird: 400.000 IDR | Valid until January 18</p><p>ABOUT DEVI MA<br>Devi Ma is a Shamanic Sound Healer, Modern Day Priestess, Multi-Dimensional Light Worker, Reiki Master, Medicine Women, who has been in the healing arts for over two decades, supporting people to heal, transform and awakening to the Essence of their Soul.  Devi Ma holds a sacred space of high vibration frequencies of light and loving presence, to assist you on your journey to heart to Remember the Spirit of Breath.</p><p>Terms of service: https://www.radiantlyalive.com/terms-of-service-studio</p>",
+   "startsAt": "2027-01-21T07:00:00.000Z",
+   "endsAt": "2027-01-21T09:00:00.000Z",
+   "durationInMinutes": 120,
+   "spotsLeft": 25,
+   "teacher": {
+    "name": "Devi Ma",
+    "pictureUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/2860-picture.jpg?t=1657533113"
+   },
+   "location": "Radiantly Alive Ubud",
+   "isInPerson": true,
+   "imageUrl": "https://images.momence.com/h/5617/session-banner/6c5ce9fc-ae6d-4783-9b26-6537bda994d8.jpeg",
+   "tags": [],
+   "bookUrl": "https://momence.com/s/148815899"
   }
  ]
 }
