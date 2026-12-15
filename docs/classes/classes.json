@@ -1,80 +1,14 @@
 {
- "generatedAt": "2026-12-14T09:59:38.237Z",
- "count": 10,
+ "generatedAt": "2026-12-15T07:32:35.964Z",
+ "count": 13,
  "sessions": [
-  {
-   "id": 148652810,
-   "name": "Class | Yin",
-   "startsAt": "2026-12-14T10:00:00.000Z",
-   "endsAt": "2026-12-14T11:15:00.000Z",
-   "durationInMinutes": 75,
-   "spotsLeft": 43,
-   "teacher": "Lucinda Rose Muldoon",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/148652810"
-  },
-  {
-   "id": 148651916,
-   "name": "Class | Gentle Flow",
-   "startsAt": "2026-12-14T23:30:00.000Z",
-   "endsAt": "2026-12-15T00:45:00.000Z",
-   "durationInMinutes": 75,
-   "spotsLeft": 46,
-   "teacher": "Niko Kisic",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/148651916"
-  },
-  {
-   "id": 148651924,
-   "name": "Class | RA Vinyasa",
-   "startsAt": "2026-12-15T01:00:00.000Z",
-   "endsAt": "2026-12-15T02:30:00.000Z",
-   "durationInMinutes": 90,
-   "spotsLeft": 46,
-   "teacher": "Lucinda Rose Muldoon",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/148651924"
-  },
-  {
-   "id": 148651942,
-   "name": "Class | Mindfulness & Meditation",
-   "startsAt": "2026-12-15T01:00:00.000Z",
-   "endsAt": "2026-12-15T02:00:00.000Z",
-   "durationInMinutes": 60,
-   "spotsLeft": 48,
-   "teacher": "Putu Yudiantara",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/148651942"
-  },
-  {
-   "id": 148652027,
-   "name": "Class | Vinyasa Krama",
-   "startsAt": "2026-12-15T03:00:00.000Z",
-   "endsAt": "2026-12-15T04:15:00.000Z",
-   "durationInMinutes": 75,
-   "spotsLeft": 47,
-   "teacher": "Nitin Bartwal",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/148652027"
-  },
-  {
-   "id": 148652335,
-   "name": "Class | Mastering Your Nervous System",
-   "startsAt": "2026-12-15T06:00:00.000Z",
-   "endsAt": "2026-12-15T07:15:00.000Z",
-   "durationInMinutes": 75,
-   "spotsLeft": 49,
-   "teacher": "Naomi Galinski, PhD",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/148652335"
-  },
   {
    "id": 148652798,
    "name": "Class | RA Vinyasa",
    "startsAt": "2026-12-15T08:00:00.000Z",
    "endsAt": "2026-12-15T09:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 49,
+   "spotsLeft": 45,
    "teacher": "Zara Miranda",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/148652798"
@@ -85,7 +19,7 @@
    "startsAt": "2026-12-15T09:00:00.000Z",
    "endsAt": "2026-12-15T10:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 50,
+   "spotsLeft": 46,
    "teacher": "Ade Adinata",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/148652804"
@@ -96,7 +30,7 @@
    "startsAt": "2026-12-15T10:00:00.000Z",
    "endsAt": "2026-12-15T11:15:00.000Z",
    "durationInMinutes": 75,
-   "spotsLeft": 49,
+   "spotsLeft": 48,
    "teacher": "Niko Kisic",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/148652828"
@@ -111,6 +45,105 @@
    "teacher": "Adam DiMarco",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/148652317"
+  },
+  {
+   "id": 148651917,
+   "name": "Class | Gentle Flow",
+   "startsAt": "2026-12-15T23:30:00.000Z",
+   "endsAt": "2026-12-16T00:45:00.000Z",
+   "durationInMinutes": 75,
+   "spotsLeft": 48,
+   "teacher": "Niko Kisic",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/148651917"
+  },
+  {
+   "id": 148651923,
+   "name": "Class | RA Vinyasa",
+   "startsAt": "2026-12-16T01:00:00.000Z",
+   "endsAt": "2026-12-16T02:30:00.000Z",
+   "durationInMinutes": 90,
+   "spotsLeft": 50,
+   "teacher": "Denise De La Torre",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/148651923"
+  },
+  {
+   "id": 148652023,
+   "name": "Class | Black Lotus Vinyasa",
+   "startsAt": "2026-12-16T02:00:00.000Z",
+   "endsAt": "2026-12-16T03:45:00.000Z",
+   "durationInMinutes": 105,
+   "spotsLeft": 49,
+   "teacher": "Laila Elidrissi",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/148652023"
+  },
+  {
+   "id": 148652079,
+   "name": "Class | Hatha",
+   "startsAt": "2026-12-16T03:00:00.000Z",
+   "endsAt": "2026-12-16T04:30:00.000Z",
+   "durationInMinutes": 90,
+   "spotsLeft": 48,
+   "teacher": "Maximilien Pierre Leullieux",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/148652079"
+  },
+  {
+   "id": 148652075,
+   "name": "Class | Yin & Meditation",
+   "startsAt": "2026-12-16T03:00:00.000Z",
+   "endsAt": "2026-12-16T04:15:00.000Z",
+   "durationInMinutes": 75,
+   "spotsLeft": 49,
+   "teacher": "Zara Miranda",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/148652075"
+  },
+  {
+   "id": 148652799,
+   "name": "Class | RA Vinyasa",
+   "startsAt": "2026-12-16T08:00:00.000Z",
+   "endsAt": "2026-12-16T09:30:00.000Z",
+   "durationInMinutes": 90,
+   "spotsLeft": 50,
+   "teacher": "Denise De La Torre",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/148652799"
+  },
+  {
+   "id": 148652795,
+   "name": "Class | Beginner Yoga",
+   "startsAt": "2026-12-16T08:00:00.000Z",
+   "endsAt": "2026-12-16T09:15:00.000Z",
+   "durationInMinutes": 75,
+   "spotsLeft": 49,
+   "teacher": "Sari Dewi",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/148652795"
+  },
+  {
+   "id": 148652808,
+   "name": "Class | Ashtanga Inspired",
+   "startsAt": "2026-12-16T09:00:00.000Z",
+   "endsAt": "2026-12-16T10:30:00.000Z",
+   "durationInMinutes": 90,
+   "spotsLeft": 50,
+   "teacher": "Nitin Bartwal",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/148652808"
+  },
+  {
+   "id": 148652811,
+   "name": "Class | Yin",
+   "startsAt": "2026-12-16T10:00:00.000Z",
+   "endsAt": "2026-12-16T11:15:00.000Z",
+   "durationInMinutes": 75,
+   "spotsLeft": 50,
+   "teacher": "Maximilien Pierre Leullieux",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/148652811"
   }
  ]
 }

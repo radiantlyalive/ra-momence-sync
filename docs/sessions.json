@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-14T09:59:37.540Z",
- "count": 13,
+ "generatedAt": "2026-12-15T07:32:35.515Z",
+ "count": 21,
  "sessions": [
   {
    "id": 147649944,
@@ -193,6 +193,44 @@
    "bookUrl": "https://momence.com/s/147662344"
   },
   {
+   "id": 148873975,
+   "name": "Event | YINtrospection",
+   "type": "Workshop",
+   "description": "<p>Step into a sanctuary of stillness and connection — a heart-centered experience designed to nourish your body, calm your mind, and awaken your spirit.</p><p>Join us for a transformative journey that weaves together the heart-opening magic of Ceremonial Cacao, the healing resonance of a Sound Bath, the reflective depth of Journaling, and the grounding power of Yin Yoga.</p><p>This experience invites you to slow down, tune in, and reconnect — not just with yourself, but with a deeper sense of presence, purpose, and peace. It includes:<br>- Cacao Ceremony – Open your heart and awaken your senses with this ancient plant medicine, used for centuries to enhance clarity, connection, and inner joy.<br>- Sound Bath – Be carried by the soothing tones of crystal bowls and other healing sounds that restore harmony to your nervous system and energy body.<br>- Guided Journaling – Reflect, express, and align with your intentions through gentle prompts that help you hear the quiet wisdom within.<br>- Yin Yoga – Melt into deep, meditative postures that help release stored tension and encourage stillness and surrender.</p><p>Whether you’re seeking release, renewal, or simply a moment of peace, this journey offers a safe and sacred space to return to yourself.</p><p>Benefits: <br>- Reconnect with your authentic self<br>- Make peace with the past<br>- Cultivate inner clarity <br>- Feel more grounded, open, and renewed</p><p>What to Prepare:<br>Bring a journal, a pen, and an open heart.</p><p>DATE &amp; TIME<br>January 2 | 17:00 - 19:00</p><p>PRICE<br>360.000 IDR</p><p>ABOUT MAXIMILIEN<br>Maximilien has been teaching Yin Yoga and sound healing in Bali since 2023. He has experienced the transformative and healing effects of stillness and sound not only on the physical body, but also on the mind and heart.<br>Since then, through his deep presence, compassion, and emotional intelligence, Maximilien has been holding space for others to reconnect with themselves, awaken, and transform.</p><p>Terms of service: https://www.radiantlyalive.com/terms-of-service-studio</p>",
+   "startsAt": "2027-01-02T09:00:00.000Z",
+   "endsAt": "2027-01-02T11:00:00.000Z",
+   "durationInMinutes": 120,
+   "spotsLeft": 15,
+   "teacher": {
+    "name": "Maximilien Pierre Leullieux",
+    "pictureUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/87224-picture.jpg?t=1707894555256"
+   },
+   "location": "Radiantly Alive Ubud",
+   "isInPerson": true,
+   "imageUrl": "https://images.momence.com/h/5617/session-banner/e5d67e6d-2399-4f0e-8f22-359f6a9e8efb.jpeg",
+   "tags": [],
+   "bookUrl": "https://momence.com/s/148873975"
+  },
+  {
+   "id": 148872890,
+   "name": "Event | Kirtan",
+   "type": "Workshop",
+   "description": "<p>KIRTAN</p><p>Join us for an uplifting evening of kirtan — a joyful musical meditation where we chant simple sacred mantras together.</p><p>Using a call-and-response style, the group repeats each mantra, accompanied by instruments such as the harmonium and rhythmic percussion, creating a supportive and welcoming atmosphere.</p><p>You don&#39;t need to be a singer or have any previous experience with chanting. Just come, listen, and join in as you feel comfortable.</p><p>Kirtan is a beautiful way to quiet the mind, open the heart, and experience yoga beyond the physical practice — through sound, community, and shared presence.</p><p>All levels are welcome.</p><p>DATE &amp; TIME<br>January 2 | 19:00 - 20:30</p><p>PRICE<br>Regular: 250.000 IDR<br>Early bird: 200.000 IDR | Valid until January 1</p><p>ABOUT ALEXANDRA MCROBERT<br>Teaching since 2014 across four countries, with a love for the Yoga Sutras.</p><p>Alexandra began practicing yoga as a teenager while growing up in Canada. She quickly fell in love with how her asana practice supported her mental health and wellbeing, and completed her first 200 Hour Yoga Teacher Training in Vinyasa Yoga in Mexico in 2014.</p><p>Since then Alexandra has taught yoga around the world: in Canada, Kuwait, Abu Dhabi and now Bali. She completed her 300 Hour Yoga Teacher Training in Hatha, Restorative Yoga and Meditation in Bali in 2017.</p><p>She teaches many styles including vinyasa, gentle flow, meditation, and yin, and has been facilitating Yoga Teacher Trainings since 2021. Alexandra is particularly passionate about the wisdom of Patanjali&#39;s Yoga Sutras and specializes in teaching philosophy and humanities of yoga.</p><p>Terms of service: https://www.radiantlyalive.com/terms-of-service-studio</p>",
+   "startsAt": "2027-01-02T11:00:00.000Z",
+   "endsAt": "2027-01-02T12:30:00.000Z",
+   "durationInMinutes": 90,
+   "spotsLeft": null,
+   "teacher": {
+    "name": "Alexandra McRobert",
+    "pictureUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/162087-picture.jpg?t=1749794132709"
+   },
+   "location": "Radiantly Alive Ubud",
+   "isInPerson": true,
+   "imageUrl": "https://images.momence.com/h/5617/session-banner/74afeb59-5647-4b0d-9a07-3042e25d72fd.jpeg",
+   "tags": [],
+   "bookUrl": "https://momence.com/s/148872890"
+  },
+  {
    "id": 148596375,
    "name": "Workshop | Breathwork: Somatic Breath",
    "type": "Workshop",
@@ -210,6 +248,25 @@
    "imageUrl": "https://images.momence.com/h/5617/session-banner/4ecdf44f-f580-4b21-8edf-4370a1ffdb88.jpeg",
    "tags": [],
    "bookUrl": "https://momence.com/s/148596375"
+  },
+  {
+   "id": 148873098,
+   "name": "Event | Kirtan",
+   "type": "Workshop",
+   "description": "<p>KIRTAN</p><p>Join us for an uplifting evening of kirtan — a joyful musical meditation where we chant simple sacred mantras together.</p><p>Using a call-and-response style, the group repeats each mantra, accompanied by instruments such as the harmonium and rhythmic percussion, creating a supportive and welcoming atmosphere.</p><p>You don&#39;t need to be a singer or have any previous experience with chanting. Just come, listen, and join in as you feel comfortable.</p><p>Kirtan is a beautiful way to quiet the mind, open the heart, and experience yoga beyond the physical practice — through sound, community, and shared presence.</p><p>All levels are welcome.</p><p>DATE &amp; TIME<br>January 9 | 18:00 - 19:30</p><p>PRICE<br>Regular: 250.000 IDR<br>Early bird: 200.000 IDR | Valid until January 8</p><p>ABOUT ALEXANDRA MCROBERT<br>Teaching since 2014 across four countries, with a love for the Yoga Sutras.</p><p>Alexandra began practicing yoga as a teenager while growing up in Canada. She quickly fell in love with how her asana practice supported her mental health and wellbeing, and completed her first 200 Hour Yoga Teacher Training in Vinyasa Yoga in Mexico in 2014.</p><p>Since then Alexandra has taught yoga around the world: in Canada, Kuwait, Abu Dhabi and now Bali. She completed her 300 Hour Yoga Teacher Training in Hatha, Restorative Yoga and Meditation in Bali in 2017.</p><p>She teaches many styles including vinyasa, gentle flow, meditation, and yin, and has been facilitating Yoga Teacher Trainings since 2021. Alexandra is particularly passionate about the wisdom of Patanjali&#39;s Yoga Sutras and specializes in teaching philosophy and humanities of yoga.</p><p>Terms of service: https://www.radiantlyalive.com/terms-of-service-studio</p>",
+   "startsAt": "2027-01-09T10:00:00.000Z",
+   "endsAt": "2027-01-09T11:30:00.000Z",
+   "durationInMinutes": 90,
+   "spotsLeft": null,
+   "teacher": {
+    "name": "Alexandra McRobert",
+    "pictureUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/162087-picture.jpg?t=1749794132709"
+   },
+   "location": "Radiantly Alive Ubud",
+   "isInPerson": true,
+   "imageUrl": "https://images.momence.com/h/5617/session-banner/74afeb59-5647-4b0d-9a07-3042e25d72fd.jpeg",
+   "tags": [],
+   "bookUrl": "https://momence.com/s/148873098"
   },
   {
    "id": 148815718,
@@ -231,6 +288,25 @@
    "bookUrl": "https://momence.com/s/148815718"
   },
   {
+   "id": 148873226,
+   "name": "Event | Kirtan",
+   "type": "Workshop",
+   "description": "<p>KIRTAN</p><p>Join us for an uplifting evening of kirtan — a joyful musical meditation where we chant simple sacred mantras together.</p><p>Using a call-and-response style, the group repeats each mantra, accompanied by instruments such as the harmonium and rhythmic percussion, creating a supportive and welcoming atmosphere.</p><p>You don&#39;t need to be a singer or have any previous experience with chanting. Just come, listen, and join in as you feel comfortable.</p><p>Kirtan is a beautiful way to quiet the mind, open the heart, and experience yoga beyond the physical practice — through sound, community, and shared presence.</p><p>All levels are welcome.</p><p>DATE &amp; TIME<br>January 16 | 18:00 - 19:30</p><p>PRICE<br>Regular: 250.000 IDR<br>Early bird: 200.000 IDR | Valid until January 15</p><p>ABOUT ALEXANDRA MCROBERT<br>Teaching since 2014 across four countries, with a love for the Yoga Sutras.</p><p>Alexandra began practicing yoga as a teenager while growing up in Canada. She quickly fell in love with how her asana practice supported her mental health and wellbeing, and completed her first 200 Hour Yoga Teacher Training in Vinyasa Yoga in Mexico in 2014.</p><p>Since then Alexandra has taught yoga around the world: in Canada, Kuwait, Abu Dhabi and now Bali. She completed her 300 Hour Yoga Teacher Training in Hatha, Restorative Yoga and Meditation in Bali in 2017.</p><p>She teaches many styles including vinyasa, gentle flow, meditation, and yin, and has been facilitating Yoga Teacher Trainings since 2021. Alexandra is particularly passionate about the wisdom of Patanjali&#39;s Yoga Sutras and specializes in teaching philosophy and humanities of yoga.</p><p>Terms of service: https://www.radiantlyalive.com/terms-of-service-studio</p>",
+   "startsAt": "2027-01-16T10:00:00.000Z",
+   "endsAt": "2027-01-16T11:30:00.000Z",
+   "durationInMinutes": 90,
+   "spotsLeft": null,
+   "teacher": {
+    "name": "Alexandra McRobert",
+    "pictureUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/162087-picture.jpg?t=1749794132709"
+   },
+   "location": "Radiantly Alive Ubud",
+   "isInPerson": true,
+   "imageUrl": "https://images.momence.com/h/5617/session-banner/74afeb59-5647-4b0d-9a07-3042e25d72fd.jpeg",
+   "tags": [],
+   "bookUrl": "https://momence.com/s/148873226"
+  },
+  {
    "id": 148815899,
    "name": "Workshop | Spirit of Breath: Shamanic Sound Breath Journey",
    "type": "Workshop",
@@ -248,6 +324,82 @@
    "imageUrl": "https://images.momence.com/h/5617/session-banner/6c5ce9fc-ae6d-4783-9b26-6537bda994d8.jpeg",
    "tags": [],
    "bookUrl": "https://momence.com/s/148815899"
+  },
+  {
+   "id": 148873687,
+   "name": "Event | Full Moon Ceremony",
+   "type": "Workshop",
+   "description": "<p>This Full Moon Ceremony is held as a sacred and intentional circle. This two-hour experience weaves together somatic movement, cleansing practices, fire ritual, and guided meditation to support emotional release and renewal. It brings people together in shared presence, creating space to work with the heightened energy of the Full Moon through grounded ceremonial practices.</p><p>Full Moons are powerful monthly thresholds, marking the peak of the lunar cycle and offering an opportunity to pause and acknowledge what is unfolding within us. Their illuminating quality can bring emotional needs, attachments, and patterns into focus, particularly those that shape our sense of belonging and security.</p><p>Aligned with Cancer energy, this ceremony explores the themes of emotional nourishment, self-care, and unconditional love. Cancer carries the archetype of the nurturer, reminding us of the importance of creating a safe and supportive foundation within ourselves. It draws attention to our relationship with home, family, and belonging, and the ways in which we give and receive care.</p><p>Opposing the Sun in Capricorn, this Full Moon highlights the balance between our external responsibilities and our inner needs. It asks us to consider where we may have become so focused on doing, achieving, and holding everything together that we&#39;ve neglected the parts of ourselves that need tenderness and attention.</p><p>The deeper intention is to honour our emotional truth, let go of patterns that no longer serve us, and cultivate greater inner security, compassion, and connection. It is a chance to come home to ourselves and replenish our emotional reserves, recognising that caring for ourselves is an essential part of how we care for others.</p><p>Supported by the four directions and elemental forces, the experience provides a grounding framework for the work. Through the practices, there is space to slow down, settle the nervous system, and reconnect with the body. The aim is to leave feeling more centred, balanced, and at ease, with a renewed sense of connection and vitality.</p><p>AGENDA:<br>* Arrival, welcome, and anointing ritual <br>* Introduction to the ceremonial container <br>* Overview of the energetics of the Full Moon in cancer <br>* Opening Circle <br>* Somatic movement to support energetic alignment <br>* Cleansing rituals <br>* Guided journaling for reflection and intention <br>* Fire ritual <br>* Calming and grounding practices to prepare the body and nervous system <br>* Guided alchemical meditation <br>* Closing circle with optional sharing and integration</p><p>BENEFITS: <br>- Supports emotional clearing and energetic release<br>- Encourages balance, harmony, and inner recalibration<br>- Facilitates nervous system regulation and embodied presence<br>- Supports self-reflection and conscious integration<br>- Enhances emotional awareness and intuitive insight<br>- Fosters connection, belonging, and shared presence</p><p>*No prior experience required.<br>*To prepare for the ceremony, wear comfortable clothing that allows ease of movement and bring a journal for reflection.</p><p>DATE &amp; TIME<br>January 22 | 18:00 - 20:00</p><p>PRICE<br>Regular price: 550.000 IDR<br>Early bird price: 440.000 IDR | Valid until January 17</p><p>ABOUT ZARA<br>Zara is an initiated priestess in the Brotherhood and Sisterhood of Light. A Reiki practitioner and intuitive healer, her work is informed by psychic and mediumistic abilities, as well as a deep understanding of esoteric wisdom.</p><p>As a mentor and guide, she has been facilitating moon ceremonies and women’s circles for many years, creating grounded, sacred spaces for reflection, transformation, and embodied awareness.</p><p>Also an accredited senior yoga teacher, her work is rooted in presence, integrity, and years of lived experience.</p><p>Terms of service: https://www.radiantlyalive.com/terms-of-service-studio</p>",
+   "startsAt": "2027-01-22T10:00:00.000Z",
+   "endsAt": "2027-01-22T12:00:00.000Z",
+   "durationInMinutes": 120,
+   "spotsLeft": 44,
+   "teacher": {
+    "name": "Zara Miranda",
+    "pictureUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/158170-picture.jpg?t=1747984534979"
+   },
+   "location": "Radiantly Alive Ubud",
+   "isInPerson": true,
+   "imageUrl": "https://images.momence.com/h/5617/session-banner/7b2583fc-cac3-4a90-bdb3-699cc4c56ac2.jpeg",
+   "tags": [],
+   "bookUrl": "https://momence.com/s/148873687"
+  },
+  {
+   "id": 148873281,
+   "name": "Event | Kirtan",
+   "type": "Workshop",
+   "description": "<p>KIRTAN</p><p>Join us for an uplifting evening of kirtan — a joyful musical meditation where we chant simple sacred mantras together.</p><p>Using a call-and-response style, the group repeats each mantra, accompanied by instruments such as the harmonium and rhythmic percussion, creating a supportive and welcoming atmosphere.</p><p>You don&#39;t need to be a singer or have any previous experience with chanting. Just come, listen, and join in as you feel comfortable.</p><p>Kirtan is a beautiful way to quiet the mind, open the heart, and experience yoga beyond the physical practice — through sound, community, and shared presence.</p><p>All levels are welcome.</p><p>DATE &amp; TIME<br>January 23 | 18:00 - 19:30</p><p>PRICE<br>Regular: 250.000 IDR<br>Early bird: 200.000 IDR | Valid until January 22</p><p>ABOUT ALEXANDRA MCROBERT<br>Teaching since 2014 across four countries, with a love for the Yoga Sutras.</p><p>Alexandra began practicing yoga as a teenager while growing up in Canada. She quickly fell in love with how her asana practice supported her mental health and wellbeing, and completed her first 200 Hour Yoga Teacher Training in Vinyasa Yoga in Mexico in 2014.</p><p>Since then Alexandra has taught yoga around the world: in Canada, Kuwait, Abu Dhabi and now Bali. She completed her 300 Hour Yoga Teacher Training in Hatha, Restorative Yoga and Meditation in Bali in 2017.</p><p>She teaches many styles including vinyasa, gentle flow, meditation, and yin, and has been facilitating Yoga Teacher Trainings since 2021. Alexandra is particularly passionate about the wisdom of Patanjali&#39;s Yoga Sutras and specializes in teaching philosophy and humanities of yoga.</p><p>Terms of service: https://www.radiantlyalive.com/terms-of-service-studio</p>",
+   "startsAt": "2027-01-23T10:00:00.000Z",
+   "endsAt": "2027-01-23T11:30:00.000Z",
+   "durationInMinutes": 90,
+   "spotsLeft": null,
+   "teacher": {
+    "name": "Alexandra McRobert",
+    "pictureUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/162087-picture.jpg?t=1749794132709"
+   },
+   "location": "Radiantly Alive Ubud",
+   "isInPerson": true,
+   "imageUrl": "https://images.momence.com/h/5617/session-banner/74afeb59-5647-4b0d-9a07-3042e25d72fd.jpeg",
+   "tags": [],
+   "bookUrl": "https://momence.com/s/148873281"
+  },
+  {
+   "id": 148873295,
+   "name": "Event | Kirtan",
+   "type": "Workshop",
+   "description": "<p>KIRTAN</p><p>Join us for an uplifting evening of kirtan — a joyful musical meditation where we chant simple sacred mantras together.</p><p>Using a call-and-response style, the group repeats each mantra, accompanied by instruments such as the harmonium and rhythmic percussion, creating a supportive and welcoming atmosphere.</p><p>You don&#39;t need to be a singer or have any previous experience with chanting. Just come, listen, and join in as you feel comfortable.</p><p>Kirtan is a beautiful way to quiet the mind, open the heart, and experience yoga beyond the physical practice — through sound, community, and shared presence.</p><p>All levels are welcome.</p><p>DATE &amp; TIME<br>January 30 | 18:00 - 19:30</p><p>PRICE<br>Regular: 250.000 IDR<br>Early bird: 200.000 IDR | Valid until January 29</p><p>ABOUT ALEXANDRA MCROBERT<br>Teaching since 2014 across four countries, with a love for the Yoga Sutras.</p><p>Alexandra began practicing yoga as a teenager while growing up in Canada. She quickly fell in love with how her asana practice supported her mental health and wellbeing, and completed her first 200 Hour Yoga Teacher Training in Vinyasa Yoga in Mexico in 2014.</p><p>Since then Alexandra has taught yoga around the world: in Canada, Kuwait, Abu Dhabi and now Bali. She completed her 300 Hour Yoga Teacher Training in Hatha, Restorative Yoga and Meditation in Bali in 2017.</p><p>She teaches many styles including vinyasa, gentle flow, meditation, and yin, and has been facilitating Yoga Teacher Trainings since 2021. Alexandra is particularly passionate about the wisdom of Patanjali&#39;s Yoga Sutras and specializes in teaching philosophy and humanities of yoga.</p><p>Terms of service: https://www.radiantlyalive.com/terms-of-service-studio</p>",
+   "startsAt": "2027-01-30T10:00:00.000Z",
+   "endsAt": "2027-01-30T11:30:00.000Z",
+   "durationInMinutes": 90,
+   "spotsLeft": null,
+   "teacher": {
+    "name": "Alexandra McRobert",
+    "pictureUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/162087-picture.jpg?t=1749794132709"
+   },
+   "location": "Radiantly Alive Ubud",
+   "isInPerson": true,
+   "imageUrl": "https://images.momence.com/h/5617/session-banner/74afeb59-5647-4b0d-9a07-3042e25d72fd.jpeg",
+   "tags": [],
+   "bookUrl": "https://momence.com/s/148873295"
+  },
+  {
+   "id": 148874028,
+   "name": "Event | YINtrospection",
+   "type": "Workshop",
+   "description": "<p>Step into a sanctuary of stillness and connection — a heart-centered experience designed to nourish your body, calm your mind, and awaken your spirit.</p><p>Join us for a transformative journey that weaves together the heart-opening magic of Ceremonial Cacao, the healing resonance of a Sound Bath, the reflective depth of Journaling, and the grounding power of Yin Yoga.</p><p>This experience invites you to slow down, tune in, and reconnect — not just with yourself, but with a deeper sense of presence, purpose, and peace. It includes:<br>- Cacao Ceremony – Open your heart and awaken your senses with this ancient plant medicine, used for centuries to enhance clarity, connection, and inner joy.<br>- Sound Bath – Be carried by the soothing tones of crystal bowls and other healing sounds that restore harmony to your nervous system and energy body.<br>- Guided Journaling – Reflect, express, and align with your intentions through gentle prompts that help you hear the quiet wisdom within.<br>- Yin Yoga – Melt into deep, meditative postures that help release stored tension and encourage stillness and surrender.</p><p>Whether you’re seeking release, renewal, or simply a moment of peace, this journey offers a safe and sacred space to return to yourself.</p><p>Benefits: <br>- Reconnect with your authentic self<br>- Make peace with the past<br>- Cultivate inner clarity <br>- Feel more grounded, open, and renewed</p><p>What to Prepare:<br>Bring a journal, a pen, and an open heart.</p><p>DATE &amp; TIME<br>March 13 | 17:00 - 19:00</p><p>PRICE<br>360.000 IDR</p><p>ABOUT MAXIMILIEN<br>Maximilien has been teaching Yin Yoga and sound healing in Bali since 2023. He has experienced the transformative and healing effects of stillness and sound not only on the physical body, but also on the mind and heart.<br>Since then, through his deep presence, compassion, and emotional intelligence, Maximilien has been holding space for others to reconnect with themselves, awaken, and transform.</p><p>Terms of service: https://www.radiantlyalive.com/terms-of-service-studio</p>",
+   "startsAt": "2027-03-13T09:00:00.000Z",
+   "endsAt": "2027-03-13T11:00:00.000Z",
+   "durationInMinutes": 120,
+   "spotsLeft": 15,
+   "teacher": {
+    "name": "Maximilien Pierre Leullieux",
+    "pictureUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/87224-picture.jpg?t=1707894555256"
+   },
+   "location": "Radiantly Alive Ubud",
+   "isInPerson": true,
+   "imageUrl": "https://images.momence.com/h/5617/session-banner/e5d67e6d-2399-4f0e-8f22-359f6a9e8efb.jpeg",
+   "tags": [],
+   "bookUrl": "https://momence.com/s/148874028"
   }
  ]
 }
