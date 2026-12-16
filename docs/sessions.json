@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T14:31:25.003Z",
+ "generatedAt": "2026-12-16T22:22:40.815Z",
  "count": 29,
  "sessions": [
   {
@@ -86,7 +86,7 @@
    "startsAt": "2026-12-21T09:00:00.000Z",
    "endsAt": "2026-12-21T10:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 60,
+   "spotsLeft": 59,
    "teacher": {
     "name": "Bali Meditation Center",
     "pictureUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/118960-picture.jpg?t=1766630325445"
