@@ -1,36 +1,14 @@
 {
- "generatedAt": "2026-12-17T08:54:33.724Z",
- "count": 10,
+ "generatedAt": "2026-12-17T15:39:55.694Z",
+ "count": 8,
  "sessions": [
-  {
-   "id": 148652805,
-   "name": "Class | Ashtanga Inspired",
-   "startsAt": "2026-12-17T09:00:00.000Z",
-   "endsAt": "2026-12-17T10:30:00.000Z",
-   "durationInMinutes": 90,
-   "spotsLeft": 46,
-   "teacher": "Sari Dewi",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/148652805"
-  },
-  {
-   "id": 148652827,
-   "name": "Class | Slow Flow",
-   "startsAt": "2026-12-17T10:00:00.000Z",
-   "endsAt": "2026-12-17T11:15:00.000Z",
-   "durationInMinutes": 75,
-   "spotsLeft": 45,
-   "teacher": "Denise De La Torre",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/148652827"
-  },
   {
    "id": 148651912,
    "name": "Class | Gentle Flow",
    "startsAt": "2026-12-17T23:30:00.000Z",
    "endsAt": "2026-12-18T00:45:00.000Z",
    "durationInMinutes": 75,
-   "spotsLeft": 48,
+   "spotsLeft": 41,
    "teacher": "Niko Kisic",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/148651912"
@@ -41,7 +19,7 @@
    "startsAt": "2026-12-18T01:00:00.000Z",
    "endsAt": "2026-12-18T02:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 48,
+   "spotsLeft": 47,
    "teacher": "Denise De La Torre",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/148651921"
@@ -52,7 +30,7 @@
    "startsAt": "2026-12-18T02:00:00.000Z",
    "endsAt": "2026-12-18T03:45:00.000Z",
    "durationInMinutes": 105,
-   "spotsLeft": 50,
+   "spotsLeft": 48,
    "teacher": "Laila Elidrissi",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/148652024"
@@ -63,7 +41,7 @@
    "startsAt": "2026-12-18T03:00:00.000Z",
    "endsAt": "2026-12-18T04:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 49,
+   "spotsLeft": 47,
    "teacher": "Maximilien Pierre Leullieux",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/148652081"
