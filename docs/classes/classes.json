@@ -1,25 +1,14 @@
 {
- "generatedAt": "2026-12-17T19:59:43.661Z",
- "count": 16,
+ "generatedAt": "2026-12-17T23:31:48.356Z",
+ "count": 15,
  "sessions": [
-  {
-   "id": 148651912,
-   "name": "Class | Gentle Flow",
-   "startsAt": "2026-12-17T23:30:00.000Z",
-   "endsAt": "2026-12-18T00:45:00.000Z",
-   "durationInMinutes": 75,
-   "spotsLeft": 39,
-   "teacher": "Niko Kisic",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/148651912"
-  },
   {
    "id": 148651921,
    "name": "Class | RA Vinyasa",
    "startsAt": "2026-12-18T01:00:00.000Z",
    "endsAt": "2026-12-18T02:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 47,
+   "spotsLeft": 46,
    "teacher": "Denise De La Torre",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/148651921"
@@ -52,7 +41,7 @@
    "startsAt": "2026-12-18T05:00:00.000Z",
    "endsAt": "2026-12-18T07:00:00.000Z",
    "durationInMinutes": 120,
-   "spotsLeft": 50,
+   "spotsLeft": 49,
    "teacher": "Radiantly Alive",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/148652094"
