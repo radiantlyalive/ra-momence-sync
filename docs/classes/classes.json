@@ -1,58 +1,14 @@
 {
- "generatedAt": "2026-12-17T02:41:05.172Z",
- "count": 14,
+ "generatedAt": "2026-12-17T08:54:33.724Z",
+ "count": 10,
  "sessions": [
-  {
-   "id": 148652089,
-   "name": "Class | Inside Flow",
-   "startsAt": "2026-12-17T03:00:00.000Z",
-   "endsAt": "2026-12-17T04:30:00.000Z",
-   "durationInMinutes": 90,
-   "spotsLeft": 49,
-   "teacher": "Niko Kisic",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/148652089"
-  },
-  {
-   "id": 148652064,
-   "name": "Class | Vinyasa Krama",
-   "startsAt": "2026-12-17T03:00:00.000Z",
-   "endsAt": "2026-12-17T04:15:00.000Z",
-   "durationInMinutes": 75,
-   "spotsLeft": 45,
-   "teacher": "Nitin Bartwal",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/148652064"
-  },
-  {
-   "id": 148652084,
-   "name": "Class | Fly High Yoga",
-   "startsAt": "2026-12-17T05:00:00.000Z",
-   "endsAt": "2026-12-17T06:15:00.000Z",
-   "durationInMinutes": 75,
-   "spotsLeft": 12,
-   "teacher": "Ryan Miller",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/148652084"
-  },
-  {
-   "id": 148652802,
-   "name": "Class | RA Vinyasa",
-   "startsAt": "2026-12-17T08:00:00.000Z",
-   "endsAt": "2026-12-17T09:30:00.000Z",
-   "durationInMinutes": 90,
-   "spotsLeft": 46,
-   "teacher": "Niko Kisic",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/148652802"
-  },
   {
    "id": 148652805,
    "name": "Class | Ashtanga Inspired",
    "startsAt": "2026-12-17T09:00:00.000Z",
    "endsAt": "2026-12-17T10:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 50,
+   "spotsLeft": 46,
    "teacher": "Sari Dewi",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/148652805"
@@ -63,7 +19,7 @@
    "startsAt": "2026-12-17T10:00:00.000Z",
    "endsAt": "2026-12-17T11:15:00.000Z",
    "durationInMinutes": 75,
-   "spotsLeft": 49,
+   "spotsLeft": 45,
    "teacher": "Denise De La Torre",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/148652827"
@@ -74,7 +30,7 @@
    "startsAt": "2026-12-17T23:30:00.000Z",
    "endsAt": "2026-12-18T00:45:00.000Z",
    "durationInMinutes": 75,
-   "spotsLeft": 47,
+   "spotsLeft": 48,
    "teacher": "Niko Kisic",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/148651912"
@@ -129,7 +85,7 @@
    "startsAt": "2026-12-18T08:00:00.000Z",
    "endsAt": "2026-12-18T09:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 50,
+   "spotsLeft": 49,
    "teacher": "Denise De La Torre",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/148652801"
