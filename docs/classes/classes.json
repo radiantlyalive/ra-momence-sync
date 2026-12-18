@@ -1,18 +1,7 @@
 {
- "generatedAt": "2026-12-18T20:22:42.170Z",
- "count": 18,
+ "generatedAt": "2026-12-18T23:49:49.721Z",
+ "count": 17,
  "sessions": [
-  {
-   "id": 148651919,
-   "name": "Class | Gentle Flow",
-   "startsAt": "2026-12-18T23:30:00.000Z",
-   "endsAt": "2026-12-19T00:45:00.000Z",
-   "durationInMinutes": 75,
-   "spotsLeft": 45,
-   "teacher": "Nitin Bartwal",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/148651919"
-  },
   {
    "id": 148651926,
    "name": "Class | RA Vinyasa",
