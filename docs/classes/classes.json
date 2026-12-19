@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T10:14:47.684Z",
+ "generatedAt": "2026-12-19T15:29:56.425Z",
  "count": 10,
  "sessions": [
   {
@@ -8,7 +8,7 @@
    "startsAt": "2026-12-19T23:30:00.000Z",
    "endsAt": "2026-12-20T00:45:00.000Z",
    "durationInMinutes": 75,
-   "spotsLeft": 48,
+   "spotsLeft": 47,
    "teacher": "Sari Dewi",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/148651920"
@@ -19,7 +19,7 @@
    "startsAt": "2026-12-20T01:00:00.000Z",
    "endsAt": "2026-12-20T02:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 44,
+   "spotsLeft": 45,
    "teacher": "Niko Kisic",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/148651940"
@@ -41,7 +41,7 @@
    "startsAt": "2026-12-20T02:00:00.000Z",
    "endsAt": "2026-12-20T03:45:00.000Z",
    "durationInMinutes": 105,
-   "spotsLeft": 50,
+   "spotsLeft": 48,
    "teacher": "Laila Elidrissi",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/148652025"
@@ -63,7 +63,7 @@
    "startsAt": "2026-12-20T03:00:00.000Z",
    "endsAt": "2026-12-20T04:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 50,
+   "spotsLeft": 49,
    "teacher": "Maximilien Pierre Leullieux",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/148652082"
@@ -85,7 +85,7 @@
    "startsAt": "2026-12-20T05:00:00.000Z",
    "endsAt": "2026-12-20T06:15:00.000Z",
    "durationInMinutes": 75,
-   "spotsLeft": 14,
+   "spotsLeft": 13,
    "teacher": "Ryan Miller",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/148652088"
