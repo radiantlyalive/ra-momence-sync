@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T10:14:47.402Z",
+ "generatedAt": "2026-12-20T01:21:15.229Z",
  "count": 30,
  "sessions": [
   {
@@ -48,7 +48,7 @@
    "startsAt": "2026-12-23T10:00:00.000Z",
    "endsAt": "2026-12-23T12:00:00.000Z",
    "durationInMinutes": 120,
-   "spotsLeft": 42,
+   "spotsLeft": 41,
    "teacher": {
     "name": "Zara Miranda",
     "pictureUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/158170-picture.jpg?t=1747984534979"
