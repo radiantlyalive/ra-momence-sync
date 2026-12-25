@@ -1,25 +1,14 @@
 {
- "generatedAt": "2026-12-25T08:42:33.558Z",
- "count": 8,
+ "generatedAt": "2026-12-25T16:00:07.445Z",
+ "count": 15,
  "sessions": [
-  {
-   "id": 149031527,
-   "name": "Class | Yin",
-   "startsAt": "2026-12-25T10:00:00.000Z",
-   "endsAt": "2026-12-25T11:15:00.000Z",
-   "durationInMinutes": 75,
-   "spotsLeft": 45,
-   "teacher": "Maximilien Pierre Leullieux",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/149031527"
-  },
   {
    "id": 149030928,
    "name": "Class | Gentle Flow",
    "startsAt": "2026-12-25T23:30:00.000Z",
    "endsAt": "2026-12-26T00:45:00.000Z",
    "durationInMinutes": 75,
-   "spotsLeft": 46,
+   "spotsLeft": 42,
    "teacher": "Nitin Bartwal",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/149030928"
@@ -30,7 +19,7 @@
    "startsAt": "2026-12-26T01:00:00.000Z",
    "endsAt": "2026-12-26T02:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 43,
+   "spotsLeft": 40,
    "teacher": "Sari Dewi",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/149030970"
@@ -52,7 +41,7 @@
    "startsAt": "2026-12-26T05:00:00.000Z",
    "endsAt": "2026-12-26T06:15:00.000Z",
    "durationInMinutes": 75,
-   "spotsLeft": 11,
+   "spotsLeft": 10,
    "teacher": "Ryan Miller",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/149031005"
@@ -89,6 +78,94 @@
    "teacher": "Nitin Bartwal",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/149031370"
+  },
+  {
+   "id": 149030955,
+   "name": "Class | Gentle Flow",
+   "startsAt": "2026-12-26T23:30:00.000Z",
+   "endsAt": "2026-12-27T00:45:00.000Z",
+   "durationInMinutes": 75,
+   "spotsLeft": 48,
+   "teacher": "Sari Dewi",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/149030955"
+  },
+  {
+   "id": 149031550,
+   "name": "Class | Himalayan Kriya Yoga",
+   "startsAt": "2026-12-27T01:00:00.000Z",
+   "endsAt": "2026-12-27T02:30:00.000Z",
+   "durationInMinutes": 90,
+   "spotsLeft": 29,
+   "teacher": "Samten Kriya",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/149031550"
+  },
+  {
+   "id": 149030971,
+   "name": "Class | RA Vinyasa",
+   "startsAt": "2026-12-27T01:00:00.000Z",
+   "endsAt": "2026-12-27T02:30:00.000Z",
+   "durationInMinutes": 90,
+   "spotsLeft": 48,
+   "teacher": "Ade Adinata",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/149030971"
+  },
+  {
+   "id": 149031392,
+   "name": "Class | Hatha",
+   "startsAt": "2026-12-27T03:00:00.000Z",
+   "endsAt": "2026-12-27T04:30:00.000Z",
+   "durationInMinutes": 90,
+   "spotsLeft": 49,
+   "teacher": "Maximilien Pierre Leullieux",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/149031392"
+  },
+  {
+   "id": 149031525,
+   "name": "Open shala for self practice",
+   "startsAt": "2026-12-27T05:00:00.000Z",
+   "endsAt": "2026-12-27T07:00:00.000Z",
+   "durationInMinutes": 120,
+   "spotsLeft": 50,
+   "teacher": "Radiantly Alive",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/149031525"
+  },
+  {
+   "id": 149031006,
+   "name": "Class | Fly High Yoga",
+   "startsAt": "2026-12-27T05:00:00.000Z",
+   "endsAt": "2026-12-27T06:15:00.000Z",
+   "durationInMinutes": 75,
+   "spotsLeft": 15,
+   "teacher": "Ryan Miller",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/149031006"
+  },
+  {
+   "id": 149031161,
+   "name": "Class | RA Vinyasa",
+   "startsAt": "2026-12-27T08:00:00.000Z",
+   "endsAt": "2026-12-27T09:30:00.000Z",
+   "durationInMinutes": 90,
+   "spotsLeft": 50,
+   "teacher": "Niken Ismoyo",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/149031161"
+  },
+  {
+   "id": 149031546,
+   "name": "Class | Candlelight Yin",
+   "startsAt": "2026-12-27T10:00:00.000Z",
+   "endsAt": "2026-12-27T11:15:00.000Z",
+   "durationInMinutes": 75,
+   "spotsLeft": 50,
+   "teacher": "Maximilien Pierre Leullieux",
+   "location": "Radiantly Alive Ubud",
+   "bookUrl": "https://momence.com/s/149031546"
   }
  ]
 }
