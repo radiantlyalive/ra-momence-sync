@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T16:29:20.517Z",
+ "generatedAt": "2026-12-27T20:56:48.392Z",
  "count": 16,
  "sessions": [
   {
@@ -41,7 +41,7 @@
    "startsAt": "2026-12-28T03:00:00.000Z",
    "endsAt": "2026-12-28T04:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 48,
+   "spotsLeft": 42,
    "teacher": "Niko Kisic",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/149405570"
@@ -63,7 +63,7 @@
    "startsAt": "2026-12-28T08:00:00.000Z",
    "endsAt": "2026-12-28T09:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 49,
+   "spotsLeft": 48,
    "teacher": "Ade Adinata",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/149405675"
