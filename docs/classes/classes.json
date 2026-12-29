@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T17:33:57.036Z",
+ "generatedAt": "2026-12-29T22:51:26.635Z",
  "count": 14,
  "sessions": [
   {
@@ -8,7 +8,7 @@
    "startsAt": "2026-12-29T23:30:00.000Z",
    "endsAt": "2026-12-30T00:45:00.000Z",
    "durationInMinutes": 75,
-   "spotsLeft": 44,
+   "spotsLeft": 43,
    "teacher": "Alexandra McRobert",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/149405546"
