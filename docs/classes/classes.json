@@ -1,47 +1,14 @@
 {
- "generatedAt": "2026-12-28T18:43:19.030Z",
- "count": 17,
+ "generatedAt": "2026-12-29T02:05:48.053Z",
+ "count": 14,
  "sessions": [
-  {
-   "id": 149405496,
-   "name": "Class | Gentle Flow",
-   "startsAt": "2026-12-28T23:30:00.000Z",
-   "endsAt": "2026-12-29T00:45:00.000Z",
-   "durationInMinutes": 75,
-   "spotsLeft": 39,
-   "teacher": "Alexandra McRobert",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/149405496"
-  },
-  {
-   "id": 149405554,
-   "name": "Class | RA Vinyasa",
-   "startsAt": "2026-12-29T01:00:00.000Z",
-   "endsAt": "2026-12-29T02:30:00.000Z",
-   "durationInMinutes": 90,
-   "spotsLeft": 46,
-   "teacher": "Niko Kisic",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/149405554"
-  },
-  {
-   "id": 149405827,
-   "name": "Class | Mindfulness & Meditation",
-   "startsAt": "2026-12-29T01:00:00.000Z",
-   "endsAt": "2026-12-29T02:00:00.000Z",
-   "durationInMinutes": 60,
-   "spotsLeft": 47,
-   "teacher": "Putu Yudiantara",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/149405827"
-  },
   {
    "id": 149405797,
    "name": "Class | Vinyasa Krama",
    "startsAt": "2026-12-29T03:00:00.000Z",
    "endsAt": "2026-12-29T04:15:00.000Z",
    "durationInMinutes": 75,
-   "spotsLeft": 46,
+   "spotsLeft": 43,
    "teacher": "Nitin Bartwal",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/149405797"
@@ -52,7 +19,7 @@
    "startsAt": "2026-12-29T05:00:00.000Z",
    "endsAt": "2026-12-29T06:15:00.000Z",
    "durationInMinutes": 75,
-   "spotsLeft": 9,
+   "spotsLeft": 8,
    "teacher": "Ricardo Roestenburg",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/149405840"
@@ -96,7 +63,7 @@
    "startsAt": "2026-12-29T23:30:00.000Z",
    "endsAt": "2026-12-30T00:45:00.000Z",
    "durationInMinutes": 75,
-   "spotsLeft": 47,
+   "spotsLeft": 46,
    "teacher": "Alexandra McRobert",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/149405546"
@@ -107,7 +74,7 @@
    "startsAt": "2026-12-30T01:00:00.000Z",
    "endsAt": "2026-12-30T02:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 48,
+   "spotsLeft": 49,
    "teacher": "Denise De La Torre",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/149405555"
