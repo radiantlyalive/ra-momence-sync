@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T02:05:47.588Z",
+ "generatedAt": "2026-12-29T09:38:18.778Z",
  "count": 22,
  "sessions": [
   {
@@ -10,7 +10,7 @@
    "startsAt": "2027-01-02T09:00:00.000Z",
    "endsAt": "2027-01-02T11:00:00.000Z",
    "durationInMinutes": 120,
-   "spotsLeft": 14,
+   "spotsLeft": 12,
    "teacher": {
     "name": "Maximilien Pierre Leullieux",
     "pictureUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/87224-picture.jpg?t=1707894555256"
@@ -333,7 +333,7 @@
    "startsAt": "2027-01-27T09:00:00.000Z",
    "endsAt": "2027-01-27T10:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 30,
+   "spotsLeft": 29,
    "teacher": {
     "name": "Devi Ma",
     "pictureUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/2860-picture.jpg?t=1657533113"
