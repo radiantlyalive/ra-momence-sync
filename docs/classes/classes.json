@@ -1,25 +1,14 @@
 {
- "generatedAt": "2026-12-30T18:28:33.798Z",
- "count": 5,
+ "generatedAt": "2026-12-30T23:56:09.217Z",
+ "count": 4,
  "sessions": [
-  {
-   "id": 149641039,
-   "name": "Class | Gentle Flow",
-   "startsAt": "2026-12-30T23:30:00.000Z",
-   "endsAt": "2026-12-31T00:45:00.000Z",
-   "durationInMinutes": 75,
-   "spotsLeft": 48,
-   "teacher": "Alexandra McRobert",
-   "location": "Radiantly Alive Ubud",
-   "bookUrl": "https://momence.com/s/149641039"
-  },
   {
    "id": 149405556,
    "name": "Class | RA Vinyasa",
    "startsAt": "2026-12-31T01:00:00.000Z",
    "endsAt": "2026-12-31T02:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 45,
+   "spotsLeft": 44,
    "teacher": "Denise De La Torre",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/149405556"

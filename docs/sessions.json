@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T11:07:15.038Z",
+ "generatedAt": "2026-12-30T23:56:08.936Z",
  "count": 23,
  "sessions": [
   {
@@ -10,7 +10,7 @@
    "startsAt": "2027-01-02T09:00:00.000Z",
    "endsAt": "2027-01-02T11:00:00.000Z",
    "durationInMinutes": 120,
-   "spotsLeft": 8,
+   "spotsLeft": 7,
    "teacher": {
     "name": "Maximilien Pierre Leullieux",
     "pictureUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/87224-picture.jpg?t=1707894555256"
