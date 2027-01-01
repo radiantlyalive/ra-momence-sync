@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T20:42:17.743Z",
+ "generatedAt": "2027-01-01T01:42:08.451Z",
  "count": 7,
  "sessions": [
   {
@@ -8,7 +8,7 @@
    "startsAt": "2027-01-01T23:30:00.000Z",
    "endsAt": "2027-01-02T00:45:00.000Z",
    "durationInMinutes": 75,
-   "spotsLeft": 47,
+   "spotsLeft": 46,
    "teacher": "Niko Kisic",
    "location": "Radiantly Alive Ubud",
    "bookUrl": "https://momence.com/s/149405550"
