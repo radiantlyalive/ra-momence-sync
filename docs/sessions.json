@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T08:55:57.724Z",
+ "generatedAt": "2027-01-01T17:12:23.176Z",
  "count": 23,
  "sessions": [
   {
@@ -10,7 +10,7 @@
    "startsAt": "2027-01-02T09:00:00.000Z",
    "endsAt": "2027-01-02T11:00:00.000Z",
    "durationInMinutes": 120,
-   "spotsLeft": 5,
+   "spotsLeft": 3,
    "teacher": {
     "name": "Maximilien Pierre Leullieux",
     "pictureUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/87224-picture.jpg?t=1707894555256"
@@ -67,7 +67,7 @@
    "startsAt": "2027-01-04T09:00:00.000Z",
    "endsAt": "2027-01-04T10:30:00.000Z",
    "durationInMinutes": 90,
-   "spotsLeft": 59,
+   "spotsLeft": 58,
    "teacher": {
     "name": "Bali Meditation Center",
     "pictureUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/118960-picture.jpg?t=1766630325445"
